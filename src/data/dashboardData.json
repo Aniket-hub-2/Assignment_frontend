@@ -1,0 +1,92 @@
+{
+  "dashboard": {
+    "categories": [
+      {
+        "id": "cat_cspm",
+        "title": "CSPM Executive Dashboard",
+        "widgets": [
+          {
+            "id": "wid_cloud_accounts",
+            "title": "Cloud Accounts",
+            "type": "DonutChart",
+            "data": {
+              "total": 4,
+              "series": [
+                { "label": "Connected", "value": 2, "color": "#4A90E2" },
+                { "label": "Not Connected", "value": 2, "color": "#D3D3D3" }
+              ]
+            }
+          },
+          {
+            "id": "wid_risk_assessment",
+            "title": "Cloud Account Risk Assessment",
+            "type": "DonutChartWithTotal",
+            "data": {
+              "total": 9659,
+              "series": [
+                { "label": "Failed", "value": 1089, "color": "#D0021B" },
+                { "label": "Warning", "value": 681, "color": "#F5A623" },
+                { "label": "Not available", "value": 36, "color": "#9B9B9B" },
+                { "label": "Passed", "value": 7253, "color": "#2ECC71" }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "cat_cwpp",
+        "title": "CWPP Dashboard:",
+        "widgets": [
+          {
+            "id": "wid_namespace_alerts",
+            "title": "Top 5 Namespace Specific Alerts",
+            "type": "NoData",
+            "data": {
+              "message": "No Graph data available"
+            }
+          },
+          {
+            "id": "wid_workload_alerts",
+            "title": "Workload Alerts",
+            "type": "NoData",
+            "data": {
+              "message": "No Graph data available"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cat_registry",
+        "title": "Registry Scan",
+        "widgets": [
+          {
+            "id": "wid_image_risk",
+            "title": "Image Risk Assessment",
+            "type": "StackedBar",
+            "data": {
+              "total": 1470,
+              "totalLabel": "Total vulnerabilities",
+              "series": [
+                { "label": "Critical", "value": 81, "color": "#D0021B" },
+                { "label": "High", "value": 750, "color": "#F5A623" }
+              ]
+            }
+          },
+          {
+            "id": "wid_image_security",
+            "title": "Image Security Issues",
+            "type": "StackedBar",
+            "data": {
+              "total": 2,
+              "totalLabel": "Total images",
+              "series": [
+                { "label": "Critical", "value": 1, "color": "#D0021B" },
+                { "label": "High", "value": 2, "color": "#F5A623" }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

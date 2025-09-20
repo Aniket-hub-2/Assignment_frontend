@@ -1,0 +1,50 @@
+/* src/components/dashboard/CategorySection.css */
+.category-section {
+  width: 100%;
+  margin-bottom: 2.5rem; /* More space between categories */
+}
+
+.category-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 1rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid #6e41e2; /* Accent color from PDF */
+}
+
+.widgets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); /* Wider widgets */
+  gap: 1.75rem;
+}
+
+.add-widget-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  min-height: 220px;
+  transition: all 0.2s ease-in-out;
+}
+
+.add-widget-placeholder:hover {
+  border-color: #6e41e2;
+  background-color: #f1eefc;
+}
+
+.add-widget-btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #868e96;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.add-widget-placeholder:hover .add-widget-btn {
+  color: #6e41e2;
+}
